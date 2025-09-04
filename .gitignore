@@ -37,6 +37,9 @@ env/
 
 # Local development settings
 local_settings.py
+*.env
+secrets.*
+config.*
 
 # Logs and databases
 *.log
@@ -51,3 +54,8 @@ local_settings.py
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Sensitive data
+*_token*
+*_secret*
+*_key*
